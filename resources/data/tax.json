@@ -1,0 +1,78 @@
+{
+  "codes": {
+    "V13": {
+      "bp": 1300,
+      "label": "13% VAT",
+      "choice": true
+    },
+    "V5": {
+      "bp": 500,
+      "label": "5% VAT"
+    },
+    "Z0": {
+      "bp": 0,
+      "label": "0 VAT",
+      "choice": true
+    },
+    "EX": {
+      "bp": 0,
+      "label": "No VAT",
+      "choice": true
+    }
+  },
+  "tds_rates": [
+    {
+      "bp": 0,
+      "label": "No TDS"
+    },
+    {
+      "bp": 150,
+      "label": "1.5% · contract, or service with VAT bill"
+    },
+    {
+      "bp": 500,
+      "label": "5% · dividend"
+    },
+    {
+      "bp": 600,
+      "label": "6% · deposit interest to individuals"
+    },
+    {
+      "bp": 1000,
+      "label": "10% · rent"
+    },
+    {
+      "bp": 1500,
+      "label": "15% · service without VAT bill, commission"
+    }
+  ],
+  "ssf": {
+    "employee_bp": 1100,
+    "employer_bp": 2000
+  },
+  "ssf_deduction_cap": 50000000,
+  "salary_tax_bands": {
+    "2083": [
+      [
+        100000000,
+        100
+      ],
+      [
+        150000000,
+        1000
+      ],
+      [
+        250000000,
+        2000
+      ],
+      [
+        400000000,
+        2700
+      ],
+      [
+        null,
+        2900
+      ]
+    ]
+  }
+}

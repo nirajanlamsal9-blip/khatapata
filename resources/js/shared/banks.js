@@ -1,0 +1,7 @@
+// Class A and B institutions on Nepal Rastra Bank's list for mid-November 2026 (Kartik 2083).
+// https://www.nrb.org.np/contents/uploads/2026/12/List-of-BFIs-Kartik-2083-English.pdf
+// Banks merge often: edit these lists when NRB publishes a new one.
+export const COMMERCIAL_BANKS = ['Agricultural Development Bank Ltd.', 'Citizens Bank International Ltd.', 'Everest Bank Ltd.', 'Global IME Bank Ltd.', 'Himalayan Bank Ltd.', 'Kumari Bank Ltd.', 'Laxmi Sunrise Bank Ltd.', 'Machhapuchchhre Bank Ltd.', 'Nabil Bank Ltd.', 'Nepal Bank Ltd.', 'Nepal Investment Mega Bank Ltd.', 'Nepal SBI Bank Ltd.', 'NIC Asia Bank Ltd.', 'NMB Bank Ltd.', 'Prabhu Bank Ltd.', 'Prime Commercial Bank Ltd.', 'Rastriya Banijya Bank Ltd.', 'Sanima Bank Ltd.', 'Siddhartha Bank Ltd.', 'Standard Chartered Bank Nepal Ltd.']
+export const DEVELOPMENT_BANKS = ['Corporate Development Bank Ltd.', 'Excel Development Bank Ltd.', 'Garima Bikas Bank Ltd.', 'Green Development Bank Ltd.', 'Jyoti Bikas Bank Ltd.', 'Kamana Sewa Bikas Bank Ltd.', 'Karnali Development Bank Ltd.', 'Lumbini Bikas Bank Ltd.', 'Mahalaxmi Bikas Bank Ltd.', 'Miteri Development Bank Ltd.', 'Muktinath Bikas Bank Ltd.', 'Narayani Development Bank Ltd.', 'Salapa Bikash Bank Ltd.', 'Sangrila Development Bank Ltd.', 'Saptakoshi Development Bank Ltd.', 'Shine Resunga Development Bank Ltd.', 'Sindhu Bikas Bank Ltd.']
+export const WALLETS = ['eSewa', 'Khalti', 'IME Pay', 'Fonepay']
+export const BANK_OPTIONS = [...COMMERCIAL_BANKS, ...DEVELOPMENT_BANKS].map(n => ({ id: n, label: n }))

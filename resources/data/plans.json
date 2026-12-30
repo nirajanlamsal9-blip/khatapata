@@ -1,0 +1,110 @@
+{
+  "trial_days": 30,
+  "plans": {
+    "free": {
+      "label": "Free",
+      "month": 0,
+      "year": 0,
+      "about": "For a new or small shop that wants proper books"
+    },
+    "growth": {
+      "label": "Standard",
+      "month": 1200,
+      "year": 12000,
+      "about": "For a trading business with staff and stock"
+    },
+    "business": {
+      "label": "Premium",
+      "month": 2200,
+      "year": 22000,
+      "about": "For owners who steer by the numbers"
+    }
+  },
+  "features": {
+    "orders": {
+      "plan": "growth",
+      "label": "Quotations, sales orders and purchase orders"
+    },
+    "team": {
+      "plan": "growth",
+      "label": "Your whole team, with roles and approval"
+    },
+    "warehouses": {
+      "plan": "growth",
+      "label": "More than one warehouse, transfers and variant items"
+    },
+    "matching": {
+      "plan": "growth",
+      "label": "Matching with your bank statement"
+    },
+    "files": {
+      "plan": "growth",
+      "label": "Scanned bills kept with each entry"
+    },
+    "imports": {
+      "plan": "growth",
+      "label": "Import contacts and items from Excel (CSV)"
+    },
+    "pos": {
+      "plan": "growth",
+      "label": "POS with barcode scanning, split payment, held bills and small receipts"
+    },
+    "production": {
+      "plan": "business",
+      "label": "Manufacturing: recipes, work orders, wastage, batches and real cost"
+    },
+    "payroll": {
+      "plan": "business",
+      "label": "Staff attendance, salary sheet, SSF and salary tax"
+    },
+    "insight": {
+      "plan": "business",
+      "label": "Profit by item, monthly comparisons and ratio analysis"
+    },
+    "trading": {
+      "plan": "business",
+      "label": "Month-by-month net trading assets"
+    },
+    "crm": {
+      "plan": "business",
+      "label": "Deals and tasks for your sales team"
+    }
+  },
+  "feature_names": {
+    "pos": "POS",
+    "production": "Manufacturing",
+    "payroll": "Staff and salaries",
+    "orders": "Quotations and orders",
+    "warehouses": "Warehouses and variant items",
+    "crm": "Deals and tasks",
+    "team": "Team with roles",
+    "files": "Scanned bills",
+    "matching": "Bank matching",
+    "imports": "Import from file",
+    "insight": "Profit by item and ratios",
+    "trading": "Net trading assets"
+  },
+  "includes": {
+    "free": [
+      "Invoices, credit notes and customer payments",
+      "Purchase bills, expenses and supplier payments",
+      "Full double-entry ledger and journal vouchers",
+      "13% VAT, TDS, Annex 5 and Annex 13 reports",
+      "Stock count and real cost in one warehouse",
+      "A login for your accountant",
+      "Bank accounts and cheque register",
+      "Barcode labels and five invoice designs",
+      "BS and AD dates, two-step login, full data download"
+    ],
+    "business": [
+      "Profit on every item you sell",
+      "Sales and purchases compared month by month",
+      "Ratio analysis: margins, stock turnover, collection days",
+      "Net trading assets at each month-end",
+      "A deals list with stages and expected amounts",
+      "Tasks with due dates for your team",
+      "Manufacturing: recipes, work orders, wastage, batches and real cost",
+      "Staff attendance, salary sheet, SSF and salary tax"
+    ]
+  }
+}

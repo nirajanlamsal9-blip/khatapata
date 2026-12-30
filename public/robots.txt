@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /$
+Allow: /features
+Allow: /pricing
+Allow: /business
+Allow: /about
+Allow: /blog
+Allow: /tools
+Allow: /accountants
+Allow: /privacy
+Allow: /terms
+Allow: /build/
+Allow: /shots/
+Disallow: /

@@ -1,0 +1,67 @@
+{
+  "roles": {
+    "owner": {
+      "label": "Owner",
+      "about": "Everything, including the subscription and removing people"
+    },
+    "admin": {
+      "label": "Admin",
+      "about": "Everything except changing owners"
+    },
+    "accountant": {
+      "label": "Accountant",
+      "about": "All books and approvals, and the reports the owner allows"
+    },
+    "sales": {
+      "label": "Sales",
+      "about": "Customers, deals, and draft sales papers that wait for approval"
+    },
+    "viewer": {
+      "label": "Viewer",
+      "about": "Can look at books and the reports the owner allows, changes nothing"
+    }
+  },
+  "can": {
+    "owner": [
+      "books.read",
+      "reports",
+      "sales.write",
+      "purchase.write",
+      "accounting.write",
+      "inventory.write",
+      "crm.write",
+      "approve",
+      "admin",
+      "owner"
+    ],
+    "admin": [
+      "books.read",
+      "reports",
+      "sales.write",
+      "purchase.write",
+      "accounting.write",
+      "inventory.write",
+      "crm.write",
+      "approve",
+      "admin"
+    ],
+    "accountant": [
+      "books.read",
+      "reports",
+      "sales.write",
+      "purchase.write",
+      "accounting.write",
+      "inventory.write",
+      "crm.write",
+      "approve"
+    ],
+    "sales": [
+      "sales.write",
+      "crm.write"
+    ],
+    "viewer": [
+      "books.read",
+      "reports"
+    ]
+  }
+}

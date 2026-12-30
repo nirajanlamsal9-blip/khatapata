@@ -1,0 +1,233 @@
+[
+  [
+    "Make an invoice",
+    "invoice bill sale sell customer vat print make create bikri bijak",
+    "Open Sales, Invoices and press the plus. Pick the customer, add items with quantity and rate, and save. Approve it, then print it or save it as a PDF. Stock, VAT and the ledger are updated by themselves. Each item can have 13% VAT, 0 VAT (zero rated) or No VAT (exempt), and rates can be with or without VAT.",
+    "/paper/new/invoice",
+    "/#product-invoicing"
+  ],
+  [
+    "Quotations and orders",
+    "quotation estimate sales order purchase order convert",
+    "Make a quotation under Sales, Quotations, or an order under Sales orders. When the customer agrees, turn it into an invoice with one press, so nothing is typed twice. Part of Standard and Premium.",
+    "/papers/quotation",
+    "/pricing"
+  ],
+  [
+    "Return and credit note",
+    "return refund credit note wrong bill cancel mistake delete edit",
+    "An approved bill cannot be edited or deleted. For goods that come back, open the invoice and make a credit note against it. For a mistake, cancel the invoice with a reason; the opposite entry is written for you.",
+    "/papers/credit_note",
+    "/#questions"
+  ],
+  [
+    "Purchase bills and expenses",
+    "purchase supplier bill expense rent buy kharid kharcha",
+    "Enter a supplier’s bill under Purchase, Purchase bills, and other costs such as rent under Expenses. TDS can be held back on the bill. Stock and VAT on purchases are updated by themselves.",
+    "/paper/new/bill",
+    "/#product-accounting"
+  ],
+  [
+    "Receive money and pay suppliers",
+    "record receive payment paid money customer pay supplier esewa khalti fonepay cash bank match advance",
+    "Use Sales, Customer payments to record money that comes in, and Purchase, Supplier payments for money that goes out. Choose cash, bank, cheque, Fonepay, eSewa, Khalti or card, and match the payment to the bills it covers.",
+    "/money/receipt/new",
+    "/#product-banking"
+  ],
+  [
+    "Receivables and payables",
+    "unpaid bills receivable payable owe owes due credit udhaaro udharo baki ageing outstanding late overdue statement",
+    "Open Reports, Customer receivable summary for the opening and closing receivable of each customer. Customer ageing sorts unpaid bills by how late they are, and Customer statement is what you send to one customer. Suppliers have the same reports under Payable.",
+    "/reports/customer-summary",
+    "/blog/get-paid-on-time"
+  ],
+  [
+    "POS",
+    "pos counter shop scan barcode scanner beep hold receipt cash register till split",
+    "Press POS at the top. Scan or tap items, then Pay. One bill can be split between cash, QR and card, or left on credit for a named customer. Hold keeps a bill for later. Receipts print on 80 mm or 58 mm paper. The speaker button turns the beep off. Any USB barcode scanner works. Part of Standard and Premium.",
+    "/pos",
+    "/features#pos"
+  ],
+  [
+    "Barcode labels",
+    "barcode label sticker print code",
+    "Open Inventory, Barcode labels. Pick items and how many labels, and print on A4 stickers or a 50 x 25 mm roll. Items without a code get one.",
+    "/inventory/labels",
+    "/#products"
+  ],
+  [
+    "Items and stock",
+    "item product stock inventory add low reorder count adjust warehouse variant size colour saman maujdat",
+    "Add items under Inventory, Items, with the selling rate, unit and VAT. Set a reorder level to be warned when stock is low. Use Stock adjustments when the count on the shelf differs. Stock never goes below zero. More than one warehouse and items by size or colour are part of Standard and Premium.",
+    "/inventory/products",
+    "/#product-inventory"
+  ],
+  [
+    "Manufacturing",
+    "manufacture factory production recipe bom work order raw material wastage batch",
+    "Write a recipe under Manufacturing, Recipes and batches. Then make a work order, start it, and finish it with what was really used. The app gives the real cost with wastage, labour and by-products, and Materials to buy lists what is short. Part of Premium.",
+    "/work-orders",
+    "/business#makers"
+  ],
+  [
+    "VAT and tax reports",
+    "vat tax return annex 13 5 tds register ird file summary",
+    "Open Reports, Tax report. There you find the VAT summary, sales and purchase registers, TDS report, Annex 5 and Annex 13. Khatapataapp is not approved by the Inland Revenue Department and does not send bills to CBMS. Ask your accountant about your own case.",
+    "/reports/vat-summary",
+    "/blog/before-you-file-vat"
+  ],
+  [
+    "Reports and export",
+    "report profit loss balance sheet trial balance income statement export excel google sheets pdf download",
+    "Open Reports, choose one, set the period and press Generate. The Export button gives an Excel file, a PDF, or a copy to paste into Google Sheets. Owners and admins see every report; the owner chooses which ones accountants and viewers can open.",
+    "/reports",
+    "/#product-reporting"
+  ],
+  [
+    "Bank accounts and cheques",
+    "bank account cheque post dated bounced matching statement reconcile transfer",
+    "Accounting, Bank accounts shows each balance. Cheque register follows cheques received and issued, also post-dated ones, and Bank matching ticks your entries against the bank statement.",
+    "/accounting/banks",
+    "/#product-banking"
+  ],
+  [
+    "Opening balances",
+    "opening balance old khata start move migrate import begin",
+    "Go to Settings, Opening balances and enter cash, bank, receivables, payables and stock as they were on the day before you start. Contacts and items can be brought in from a file under Import and export.",
+    "/settings/opening",
+    "/blog/paper-khata-to-software"
+  ],
+  [
+    "Print templates and logo",
+    "print template logo design a4 a5 letterhead copies terms invoice settings colour",
+    "Settings, Print templates has five designs. Settings, Invoice settings sets A4 or A5, copies, terms, bank details, signatures and the receipt size, with a live preview. Add your logo under Settings, Organization.",
+    "/settings/templates",
+    "/#product-invoicing"
+  ],
+  [
+    "Team and permissions",
+    "accountant auditor team user staff role permission accountant invite join access viewer sales login",
+    "Go to Settings, Users and permissions. Invite people by email or give them the company code, and choose a role: admin, accountant, sales or viewer. Below it, tick which reports accountants and viewers may open. An accountant’s login is free on every plan.",
+    "/settings/team",
+    "/business#accountants"
+  ],
+  [
+    "Staff, attendance and salaries",
+    "staff employee attendance salary payroll payslip ssf leave absent",
+    "Add people under Staff, Employees. Mark absences in Attendance, then make the month’s salary sheet under Payroll with SSF and salary tax, approve it, pay it and print payslips. Part of Premium.",
+    "/payroll",
+    "/pricing"
+  ],
+  [
+    "Prices and free trial",
+    "price pricing cost plan free trial standard premium subscription upgrade renew pay",
+    "",
+    "/settings/subscription",
+    "/pricing"
+  ],
+  [
+    "Forgotten password and login codes",
+    "password forgot reset code otp email login locked two step security",
+    "On the log in page press the link for a forgotten password; a reset link comes by email. A new device asks for a code sent to your email. If it does not come, look in Spam. Turn on two-step login under Settings, My account.",
+    "/settings/profile",
+    "/forgot"
+  ],
+  [
+    "Dates in BS and AD",
+    "date bs ad nepali calendar convert miti fiscal year",
+    "The BS and AD switch at the top changes the dates everywhere. The date converter is open to everyone and needs no account.",
+    "/",
+    "/tools"
+  ],
+  [
+    "Quick links on Home",
+    "quick link home shortcut dashboard change choose",
+    "On Home, press Change beside the quick links and tick the ones you use most.",
+    "/",
+    "/"
+  ],
+  [
+    "Your data and safety",
+    "data safe security backup delete privacy download export account",
+    "Every company’s books are kept apart. Posted entries cannot be edited, and the log shows who did what. An owner can download everything from Settings, Import and export.",
+    "/settings/data",
+    "/#security"
+  ],
+  [
+    "Which business it suits",
+    "business hotel restaurant shop wholesale retail service farm type suitable who",
+    "It suits shops, wholesalers, cafes and hotels, factories, clothing and hardware stores, farm suppliers and service offices. Each business sees only the features it needs.",
+    "/",
+    "/business"
+  ],
+  [
+    "Add a customer or supplier",
+    "customer supplier contact add new party pan credit limit days group grahak",
+    "Open Sales, Customers or Purchase, Suppliers and press the plus. Only the name is needed. You can add PAN, phone and address, and set credit days and a credit limit, so a bill that goes over the limit is stopped.",
+    "/contacts/customers",
+    "/#products"
+  ],
+  [
+    "Discount on a bill",
+    "discount offer less percent chhut",
+    "On an invoice you can give a discount on one line in percent, or on the whole bill in rupees. In POS, only owners, admins and accountants can give discounts or change rates.",
+    "/paper/new/invoice",
+    "/features#pos"
+  ],
+  [
+    "Approve bills made by staff",
+    "approve approval draft waiting pending sales staff",
+    "Bills made by sales staff wait as drafts. Owners, admins and accountants find them under Workflow, Transaction approval, and approve them there. Stock and the ledger change only after approval.",
+    "/approvals",
+    "/#product-documents"
+  ],
+  [
+    "Journal vouchers",
+    "journal voucher entry debit credit adjust depreciation manual",
+    "For anything that is not a bill or a payment, such as depreciation, open Accounting, Journal vouchers. Enter the lines; it can be saved only when both sides are equal.",
+    "/journals/journal/new",
+    "/blog/double-entry-with-one-bill"
+  ],
+  [
+    "Move money between accounts",
+    "transfer deposit withdraw cash bank move between contra",
+    "Use Accounting, Cash transfers for money you put in the bank, take out, or move between accounts and wallets.",
+    "/journals/transfer/new",
+    "/#product-banking"
+  ],
+  [
+    "Close a month or year",
+    "close lock period month fiscal year end new year shrawan",
+    "Set the closing date under Settings, Organization, Close the books. Nothing on or before that day can be added or cancelled. A new fiscal year needs no special step: reports carry the balances forward by themselves.",
+    "/settings/organization",
+    "/blog/before-you-file-vat"
+  ],
+  [
+    "Attach a scanned bill",
+    "attach scan photo upload file document picture",
+    "Open a bill and add a PDF or photo to it. All of them are under Workflow, Documents. Part of Standard and Premium.",
+    "/files",
+    "/#product-documents"
+  ],
+  [
+    "Units such as kg, box or litre",
+    "unit kg box litre piece dozen sack measure",
+    "Common units are ready. Add your own under Inventory, Units, and choose the unit on each item.",
+    "/list/units",
+    "/#product-inventory"
+  ],
+  [
+    "TDS",
+    "tds withhold deduct tax source",
+    "Pick the TDS rate when you enter a purchase bill or expense. The supplier is owed the rest, and the TDS waits in its own account until you pay the tax office. The TDS report lists it by supplier.",
+    "/reports/tds",
+    "/#product-reporting"
+  ],
+  [
+    "Dark mode",
+    "dark light mode theme colour night",
+    "Press the moon or sun at the top right to change between dark and light.",
+    "/",
+    "/"
+  ]
+]

@@ -1,0 +1,81 @@
+{
+  "questions": [
+    [
+      "Do I need to know accounting?",
+      "No. You enter bills and payments, and the debit and credit sides are written for you. Your accountant can open the full ledger at any time.",
+      "know accounting accountant learn difficult easy knowledge"
+    ],
+    [
+      "Can I use my old balances and stock?",
+      "Yes. Enter opening balances for accounts, customers, suppliers and items, or import contacts and items from an Excel (CSV) file.",
+      "old previous existing tally excel transfer"
+    ],
+    [
+      "Does it handle VAT and TDS?",
+      "Yes. It charges 13% VAT, keeps exempt and zero-rated sales apart, and prepares the sales and purchase registers, VAT summary, TDS report, Annex 5 and Annex 13.",
+      "handle vat tds tax support"
+    ],
+    [
+      "Is it approved by the Inland Revenue Department?",
+      "Not at this time, and it does not send bills to the IRD’s CBMS system. Ask your tax office or accountant what your business needs before you issue tax invoices from it.",
+      "approved ird inland revenue cbms legal verified certified"
+    ],
+    [
+      "What happens after the free trial?",
+      "You move to the Free plan by yourself, or choose Standard or Premium. Nothing is deleted, and everything you entered stays readable.",
+      "after trial end finish expire expired"
+    ],
+    [
+      "Can I keep the books of more than one business?",
+      "Yes. One login can hold several companies, each with its own books, team and bill numbers.",
+      "more one two multiple several company companies branch business same login"
+    ],
+    [
+      "Does it work on a phone?",
+      "Yes, in the browser. There is nothing to install.",
+      "phone mobile app android iphone tablet install computer mac windows"
+    ],
+    [
+      "Do I need the internet?",
+      "Yes. It runs in the browser, so every device sees the same books at once.",
+      "internet offline online wifi connection net"
+    ],
+    [
+      "Can several people work at the same time?",
+      "Yes. Each person has their own login and role. Standard and Premium include your whole team, and an accountant’s login is free on every plan.",
+      "several people same time staff users how many person login together"
+    ],
+    [
+      "What do I need for the POS counter?",
+      "A computer or tablet with a browser. A USB barcode scanner and an 80 mm or 58 mm receipt printer are useful, but you can start without them.",
+      "need hardware printer machine scanner device equipment counter"
+    ],
+    [
+      "Can I get my data out again?",
+      "Yes. Every list and report exports to Excel, Google Sheets or PDF, and an owner can download all records in one file.",
+      "get out leave stop export download move away copy"
+    ],
+    [
+      "How do I pay for a plan?",
+      "Open Settings, Subscription and ask for the plan you want. We contact you about the payment, and your plan starts when it is received.",
+      "pay payment buy plan esewa khalti bank how subscribe purchase"
+    ],
+    [
+      "Is there a limit on bills?",
+      "No. Every plan has unlimited invoices.",
+      "limit unlimited bills invoices how many maximum"
+    ],
+    [
+      "Is the app in Nepali?",
+      "The screens are in simple English, with Nepali dates. You can type names of items, customers and notes in Nepali.",
+      "nepali language english bhasa translate devanagari"
+    ]
+  ],
+  "on_page": [
+    "Do I need to know accounting?",
+    "Does it handle VAT and TDS?",
+    "Is it approved by the Inland Revenue Department?",
+    "What happens after the free trial?",
+    "Does it work on a phone?"
+  ]
+}

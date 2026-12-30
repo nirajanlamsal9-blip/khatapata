@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "paper-khata-to-software",
+    "look": 0,
+    "title": "How to move from a paper khata to software in one week",
+    "summary": "You do not have to type years of old pages. Five small steps are enough.",
+    "body": "Many owners wait for the \"right time\" to leave the paper khata. The right time is the first day of any month, because you only need the balances of the day before.\n\n## Day 1: count what you have\nWrite down the cash in hand and the balance of every bank account and wallet.\n\n## Day 2: list who is on credit\nGo through the old khata and note what each customer has not paid yet, and what you have not paid to each supplier. Only the final amount matters, not every old bill.\n\n## Day 3: count the stock\nStart with the twenty items that sell the most. Note the quantity and what each one cost you. The rest can follow later.\n\n## Day 4: enter the opening balances\nPut the cash, bank, receivables, payables and stock into the software as opening balances. Check the totals against your paper.\n\n## Days 5 to 7: use both\nWrite each new bill in the software and in the old khata. When both show the same cash at closing time for three days, close the paper book and keep it safe.\n\nKeep the old khata even after you stop writing in it. You may need it for old questions and for your records."
+  },
+  {
+    "slug": "double-entry-with-one-bill",
+    "look": 1,
+    "title": "Double entry explained with one bill",
+    "summary": "Why every sale is written twice, and why that protects you.",
+    "body": "Double entry sounds difficult, but the idea is simple. Money never appears from nowhere. Every rupee comes from one place and goes to another, so it is written in both.\n\n## One sale, three lines\nYou sell goods for Rs 10,000 and add 13% VAT. The bill is Rs 11,300.\n\n- Accounts receivable goes up by Rs 11,300, because the customer has to pay you.\n- Sales go up by Rs 10,000. This is your income.\n- VAT on sales goes up by Rs 1,300. This is not your money. You collect it for the tax office.\n\nThe first line is the debit side. The other two are the credit side. Both add up to Rs 11,300.\n\n## When the customer pays\nYour bank goes up by Rs 11,300 and accounts receivable goes down by the same amount. Your income does not change, because the sale was already counted.\n\n## Why it matters\nIf the two sides do not match, something is missing or typed wrongly, and you find out the same day. A single list of cash in and cash out cannot show you that.\n\nIn Khatapataapp you only write the bill. Both sides are written for you."
+  },
+  {
+    "slug": "get-paid-on-time",
+    "look": 2,
+    "title": "A weekly routine to get paid on time",
+    "summary": "Fifteen minutes every Sunday can do more for your cash than one more sale.",
+    "body": "A shop can make a profit and still have no cash, because the money is with its customers. A short weekly routine keeps receivables under control.\n\n## 1. Open the customer receivable summary\nLook at the closing receivable. Is it higher than last week? If it grows every week, you are lending more than you collect.\n\n## 2. Open the ageing report\nIt sorts the unpaid bills by how late they are. Start with the oldest, not the biggest. Old bills are the hardest to collect.\n\n## 3. Contact five customers\nSend each one a statement, so you both look at the same bills. Be polite and ask for a date, not only for \"soon\". Write the date down as a task.\n\n## 4. Match what came in\nWhen money arrives, match it to the right bill. Otherwise a paid bill still looks unpaid, and you may ask a good customer twice.\n\n## 5. Decide on new credit\nSet a credit limit for customers who are often late. It is easier to say no before the goods leave the shop."
+  },
+  {
+    "slug": "before-you-file-vat",
+    "look": 3,
+    "title": "Seven checks before you file your VAT return",
+    "summary": "Most mistakes are small and easy to find if you look before you file.",
+    "body": "Do these checks at the end of the month, before you send the return.\n\n- Every sale has a bill, and the bill numbers have no gaps.\n- Cancelled bills are marked as cancelled, not simply left out.\n- Every purchase bill has the supplier's name and PAN, and you have the original.\n- Personal shopping is not mixed with the purchases of the business.\n- Exempt sales are not counted as 13% sales, and the other way round.\n- Returned goods have a credit note or a debit note.\n- The VAT in your sales and purchase registers is the same as in the VAT summary.\n\nAfter you file, close the period in your books, so that nobody can change those bills by mistake.\n\nThis is a general checklist, not tax advice. Rules and dates can change, so ask your accountant or the Inland Revenue Department about your own case."
+  }
+]

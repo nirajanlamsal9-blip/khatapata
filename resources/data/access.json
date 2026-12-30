@@ -1,0 +1,194 @@
+{
+  "report_groups": {
+    "daily": [
+      "Day book and journals",
+      "Entries day by day",
+      [
+        "day-book",
+        "transactions",
+        "journal"
+      ]
+    ],
+    "ledger": [
+      "Ledger of an account",
+      "Cash, bank, customers, suppliers and tax",
+      [
+        "gl-detail"
+      ]
+    ],
+    "party": [
+      "Receivables and payables",
+      "Customer and supplier balances, statements and ageing",
+      [
+        "customer-summary",
+        "customer-ageing",
+        "invoice-age",
+        "customer-statement",
+        "receipt-matching",
+        "supplier-summary",
+        "supplier-ageing",
+        "bill-age",
+        "supplier-statement",
+        "payment-matching"
+      ]
+    ],
+    "tax": [
+      "VAT and tax",
+      "VAT summary, registers, TDS, Annex 5 and 13",
+      [
+        "vat-summary",
+        "sales-register",
+        "sales-return-register",
+        "purchase-register",
+        "purchase-return-register",
+        "tds",
+        "annex-13",
+        "annex-5"
+      ]
+    ],
+    "stock": [
+      "Stock",
+      "Position, movement and ageing",
+      [
+        "inventory-position",
+        "inventory-ageing",
+        "inventory-movement",
+        "inventory-ledger",
+        "inventory-master"
+      ]
+    ],
+    "checks": [
+      "Checks",
+      "Mistakes and things to look at",
+      [
+        "exceptions"
+      ]
+    ],
+    "trade": [
+      "Sales and purchase analysis",
+      "By customer, supplier, item and month",
+      [
+        "sales-summary",
+        "sales-by-customer",
+        "sales-by-item",
+        "sales-by-customer-monthly",
+        "sales-by-item-monthly",
+        "sales-master",
+        "purchase-by-supplier",
+        "purchase-by-item",
+        "purchase-by-supplier-monthly",
+        "purchase-by-item-monthly",
+        "purchase-master"
+      ]
+    ],
+    "profit": [
+      "Profit and the whole business",
+      "Income statement, balance sheet, trial balance, cash flow, ratios and profit by item",
+      [
+        "trial-balance",
+        "gl-summary",
+        "gl-master",
+        "income-statement",
+        "balance-sheet",
+        "cash-flow",
+        "product-profitability",
+        "ratios",
+        "net-trading-assets"
+      ]
+    ]
+  },
+  "limited": [
+    "accountant",
+    "viewer"
+  ],
+  "reports_at_first": [
+    "daily",
+    "ledger",
+    "party",
+    "tax",
+    "stock",
+    "checks"
+  ],
+  "screens": {
+    "pos": [
+      "/pos"
+    ],
+    "orders": [
+      "/papers/quotation",
+      "/papers/sales_order",
+      "/papers/purchase_order",
+      "/paper/new/quotation",
+      "/paper/new/sales_order",
+      "/paper/new/purchase_order"
+    ],
+    "warehouses": [
+      "/list/warehouses",
+      "/stock/transfer",
+      "/inventory/variants"
+    ],
+    "matching": [
+      "/accounting/bank"
+    ],
+    "files": [
+      "/files"
+    ],
+    "production": [
+      "/work-orders",
+      "/production",
+      "/materials",
+      "/making-report"
+    ],
+    "payroll": [
+      "/list/employees",
+      "/attendance",
+      "/payroll"
+    ],
+    "crm": [
+      "/list/deals",
+      "/list/tasks"
+    ],
+    "insight": [
+      "/reports/ratios",
+      "/reports/product-profitability",
+      "/reports/sales-by-customer-monthly",
+      "/reports/sales-by-item-monthly",
+      "/reports/purchase-by-supplier-monthly",
+      "/reports/purchase-by-item-monthly"
+    ],
+    "trading": [
+      "/reports/net-trading-assets"
+    ]
+  },
+  "kinds": {
+    "makes": [
+      "Agriculture and livestock",
+      "Agro inputs and veterinary",
+      "Manufacturing",
+      "Food, restaurant and catering",
+      "Clothing and textiles",
+      "Medical, pharmacy and health",
+      "Other"
+    ],
+    "sells": [
+      "Agro inputs and veterinary",
+      "Retail shop",
+      "Wholesale and distribution",
+      "Hardware and building materials",
+      "Food, restaurant and catering",
+      "Hotel, travel and tourism",
+      "Clothing and textiles",
+      "Electronics and mobile",
+      "Medical, pharmacy and health",
+      "Other"
+    ],
+    "no_stores": [
+      "Education and training",
+      "IT and software",
+      "Real estate",
+      "Professional services",
+      "Hotel, travel and tourism",
+      "Transport and logistics",
+      "Cooperative or NGO"
+    ]
+  }
+}

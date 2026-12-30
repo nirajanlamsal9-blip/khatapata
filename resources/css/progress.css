@@ -1,0 +1,3 @@
+/* The thin line at the top while a page is loading */
+#nprogress { pointer-events: none; }
+#nprogress .bar { position: fixed; inset: 0 0 auto; z-index: 1031; height: 2px; background: #a45bb4; }

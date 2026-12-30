@@ -1,0 +1,62 @@
+{
+  "templates": {
+    "plain": {
+      "label": "Plain",
+      "about": "Clear lines, for any printer"
+    },
+    "boxed": {
+      "label": "Boxed",
+      "about": "Every part in a frame, like a printed bill book"
+    },
+    "letterhead": {
+      "label": "Letterhead",
+      "about": "Your colour across the top"
+    },
+    "khata": {
+      "label": "Khata",
+      "about": "Ruled like a ledger page"
+    },
+    "compact": {
+      "label": "Compact",
+      "about": "Small type, for long bills or A5"
+    }
+  },
+  "headings": [
+    "Invoice",
+    "Bill",
+    "Estimate",
+    "Cash memo"
+  ],
+  "copies": [
+    "Buyer's copy",
+    "Tax office copy",
+    "Seller's copy"
+  ],
+  "defaults": {
+    "template": "plain",
+    "paper": "a4",
+    "color": "#6b2d78",
+    "heading": "Invoice",
+    "copies": 1,
+    "dates": "both",
+    "logo": true,
+    "address": true,
+    "phone": true,
+    "email": true,
+    "pan": true,
+    "hs": true,
+    "sku": false,
+    "discount": false,
+    "vat": false,
+    "words": true,
+    "prepared": true,
+    "signatures": true,
+    "terms": "",
+    "bank": "",
+    "receipt": "80",
+    "receipt_logo": false,
+    "receipt_words": false,
+    "receipt_barcode": false,
+    "receipt_auto": false
+  }
+}
