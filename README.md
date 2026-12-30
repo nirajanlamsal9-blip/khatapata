@@ -100,3 +100,10 @@ Keep copies of the database backups, `storage/app/private/files` and `.env` on a
 - **IRD approval.** It is not on the IRD list of approved billing software and does not send bills to CBMS. Before you issue tax invoices from it, ask your tax office or accountant what applies to you.
 - SMS, fixed-asset registers, online payment collection, an online shop, automatic bank feeds, more than one currency.
 - BS month lengths from 2085 are predictions until the official patro is published. Check the salary tax bands after every budget.
+
+
+
+## TO CREATE ADMIN USERIN LOCAL AND CPANEL
+- first create a normal user  "user@gmail.com" from app itself
+- assgin that user to make admin
+-php artisan khata:make-admin "user@gmail.com"
