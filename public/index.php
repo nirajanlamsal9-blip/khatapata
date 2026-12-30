@@ -10,6 +10,11 @@ if (file_exists($maintenance = __DIR__.'/../storage/framework/maintenance.php'))
     require $maintenance;
 }
 
+// The first visit on a new server makes the settings and the database...
+if (! file_exists(__DIR__.'/../.env') && file_exists(__DIR__.'/../.env.cpanel')) {
+    require __DIR__.'/../bootstrap/setup.php';
+}
+
 // Register the Composer autoloader...
 require __DIR__.'/../vendor/autoload.php';
 

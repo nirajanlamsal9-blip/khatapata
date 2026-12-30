@@ -14,7 +14,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        DB::unprepared(<<<'SQL'
+        \App\Support\Db::script(<<<'SQL'
             CREATE TABLE pos_shifts ( -- one person's turn at the cash drawer
               id INTEGER PRIMARY KEY, company_id INTEGER NOT NULL REFERENCES companies(id), user_id INTEGER NOT NULL REFERENCES users(id),
               opened_at INTEGER NOT NULL, opening_cash INTEGER NOT NULL CHECK (opening_cash >= 0),

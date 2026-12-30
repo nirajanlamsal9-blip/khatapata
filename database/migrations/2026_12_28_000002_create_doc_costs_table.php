@@ -11,7 +11,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        DB::unprepared(<<<'SQL'
+        \App\Support\Db::script(<<<'SQL'
             CREATE TABLE doc_costs (
               id INTEGER PRIMARY KEY, document_id INTEGER NOT NULL, company_id INTEGER NOT NULL, name TEXT NOT NULL, account_id INTEGER, amount INTEGER NOT NULL CHECK (amount > 0),
               FOREIGN KEY (company_id, document_id) REFERENCES documents(company_id, id),

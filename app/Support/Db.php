@@ -31,6 +31,18 @@ final class Db
         return Database::affectingStatement($sql, $values);
     }
 
+    /**
+     * Runs the SQL of a migration. SQLite before 3.37, which many hosting servers still have, does not know STRICT tables;
+     * there the tables are made without it. The keys, checks and triggers that guard the books are the same in both.
+     */
+    public static function script(string $sql): void
+    {
+        if (version_compare(Database::getServerVersion(), '3.37.0', '<')) {
+            $sql = preg_replace('/\)\s*STRICT\s*;/', ');', $sql);
+        }
+        Database::unprepared($sql);
+    }
+
     public static function insert(string $table, array $row): int
     {
         return Database::table($table)->insertGetId($row);

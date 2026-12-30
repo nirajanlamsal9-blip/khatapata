@@ -1,0 +1,17 @@
+# Only used when the website address points to this folder instead of "public", as public_html does on many cPanel
+# accounts. Every request goes to "public", so .env, the database and the code cannot be opened from the web.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # cPanel puts the files that prove an SSL certificate here
+    RewriteRule ^\.well-known/ - [L]
+
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+# Without this, an address with the name of a folder here, such as /app, would go round in circles
+<IfModule mod_dir.c>
+    DirectorySlash Off
+</IfModule>
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>

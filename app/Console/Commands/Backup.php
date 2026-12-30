@@ -2,9 +2,10 @@
 
 namespace App\Console\Commands;
 
-use App\Support\Db;
 use Illuminate\Console\Command;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
+use SQLite3;
 
 class Backup extends Command
 {
@@ -17,7 +18,23 @@ class Backup extends Command
         $dir = storage_path('app/private/backups');
         File::ensureDirectoryExists($dir, 0700);
         $to = "$dir/khatapata-".now()->format('Y-m-d-His').'.sqlite';
-        Db::run('VACUUM INTO ?', $to);
+        if (version_compare(DB::getServerVersion(), '3.27.0', '>=')) {
+            DB::statement('VACUUM INTO ?', [$to]);
+        } else { // older hosting servers
+            $from = new SQLite3(DB::getDatabaseName(), SQLITE3_OPEN_READONLY);
+            $from->enableExceptions(true);
+            $from->busyTimeout(5000);
+            $copy = new SQLite3($to);
+            if (! $from->backup($copy)) {
+                $copy->close();
+                File::delete($to);
+                $this->error('The copy could not be made');
+
+                return self::FAILURE;
+            }
+            $copy->close();
+            $from->close();
+        }
         chmod($to, 0600);
         $files = File::glob("$dir/khatapata-*.sqlite");
         rsort($files);

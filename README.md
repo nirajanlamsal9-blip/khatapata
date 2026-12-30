@@ -82,12 +82,16 @@ The database is SQLite, one file: `database/database.sqlite`. These protections 
 
 ## Put it online
 
-1. Upload the folder. The website address must point to the `public` folder, never to the project folder: the database and `.env` are in the project folder.
+**cPanel:** follow [CPANEL.md](CPANEL.md). Any other server:
+
+1. Upload the folder. The website address should point to the `public` folder, not to the project folder: the database and `.env` are in the project folder.
 2. Run `composer install --no-dev --optimize-autoloader`. The built screens are in `public/build` (run `npm run build` after changes and upload it again).
 3. In `.env`: `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL=https://your-address`, `SESSION_SECURE_COOKIE=true` and the email lines. Behind a proxy, set `TRUSTED_PROXIES`.
-4. The web server must be able to write to `database` and `storage`.
+4. The web server must be able to write to `database`, `storage` and `bootstrap/cache`.
 5. Run `php artisan migrate --force`, then `php artisan optimize`. Run `optimize` again whenever `.env` changes.
-6. For the daily backup, add this cron job: `* * * * * cd /path/to/app && php artisan schedule:run`
+6. For the daily backup, add this cron job: `15 2 * * * cd /path/to/app && php artisan khata:backup`
+
+SQLite 3.26 or newer is enough. Before 3.37 the tables are made without `STRICT`, so a database made on a newer computer may not open on an older server: let the server make its own with `migrate`.
 
 Keep copies of the database backups, `storage/app/private/files` and `.env` on another computer. `APP_KEY` in `.env` unlocks two-step logins and saved keys, so do not lose or change it.
 

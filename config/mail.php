@@ -79,6 +79,22 @@ return [
             'transport' => 'array',
         ],
 
+        // The mail program of a cPanel server, which takes mail from its own sites without a password.
+        'cpanel' => [
+            'transport' => 'failover',
+            'mailers' => ['here', 'sendmail'],
+            'retry_after' => 60,
+        ],
+
+        'here' => [
+            'transport' => 'smtp',
+            'host' => '127.0.0.1',
+            'port' => 25,
+            'timeout' => 10,
+            'auto_tls' => false, // its certificate is for another name, and the mail does not leave the machine here
+            'local_domain' => env('MAIL_EHLO_DOMAIN', parse_url((string) env('APP_URL', 'http://localhost'), PHP_URL_HOST)),
+        ],
+
         'failover' => [
             'transport' => 'failover',
             'mailers' => [

@@ -8,10 +8,13 @@ use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Database\Events\MigrationsEnded;
 use Illuminate\Http\Middleware\TrustProxies;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Artisan;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
+use Throwable;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -36,6 +39,18 @@ class AppServiceProvider extends ServiceProvider
             $file = config('database.connections.sqlite.database');
             is_file($file) && @chmod($file, 0660);
         });
+
+        if (config('khata.auto_backup') && ! $this->app->runningInConsole()) {
+            $this->app->terminating(function () {
+                try {
+                    if (Cache::add('backup-made', 1, now()->addDay())) {
+                        Artisan::call('khata:backup');
+                    }
+                } catch (Throwable $e) {
+                    report($e);
+                }
+            });
+        }
 
         $stop = fn (string $why) => fn () => throw new Bad($why, 429);
         RateLimiter::for('everyone', fn (Request $r) => Limit::perMinute(config('khata.requests_per_minute'))->by($r->ip())->response($stop('Too many requests. Wait a minute')));

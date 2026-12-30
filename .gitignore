@@ -3,6 +3,8 @@
 .env
 .env.backup
 .env.production
+.env.setup
+/khatapataapp-cpanel.zip
 .phpactor.json
 .phpunit.result.cache
 /.codex

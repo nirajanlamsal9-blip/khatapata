@@ -26,6 +26,11 @@ class SiteRules
             return redirect(Site::origin().$request->getRequestUri(), 301);
         }
 
+        // The login cookie only travels over https. A proxy that says the visitor already uses it is believed, or the two would send each other round.
+        if (app()->isProduction() && $request->isMethodSafe() && ! $request->isSecure() && str_starts_with(Site::origin(), 'https://') && $request->header('X-Forwarded-Proto') !== 'https') {
+            return redirect(Site::origin().$request->getRequestUri(), 301);
+        }
+
         // A login ends after 14 days, however busy it is. SESSION_LIFETIME ends the idle ones.
         if (Auth::check() && $request->session()->get('started_at', 0) < time() - self::LONGEST_LOGIN) {
             Auth::logout();

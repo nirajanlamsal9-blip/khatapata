@@ -14,7 +14,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        DB::unprepared(<<<'SQL'
+        \App\Support\Db::script(<<<'SQL'
             CREATE TABLE contact_groups (id INTEGER PRIMARY KEY, company_id INTEGER NOT NULL REFERENCES companies(id), name TEXT NOT NULL, UNIQUE (company_id, id), UNIQUE (company_id, name)) STRICT;
 
             CREATE TABLE contacts (

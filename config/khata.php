@@ -24,6 +24,9 @@ return [
     // Behind Nginx, Caddy or a load balancer: its address (several with commas), or * for any.
     'trusted_proxies' => env('TRUSTED_PROXIES'),
 
+    // A copy of the database once a day without a cron job, made after a visitor has the page.
+    'auto_backup' => env('AUTO_BACKUP', 'off') === 'on' || env('AUTO_BACKUP') === true,
+
     // How many requests one address may make in a minute.
     'requests_per_minute' => (int) env('REQUESTS_PER_MINUTE', 600),
 

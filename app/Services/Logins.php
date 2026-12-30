@@ -36,7 +36,8 @@ class Logins
     private function refuse(?User $user, string $why): never
     {
         if ($user) {
-            $n = Db::one('UPDATE users SET failed_count=failed_count+1 WHERE id=? RETURNING failed_count', $user->id)['failed_count'];
+            Db::run('UPDATE users SET failed_count=failed_count+1 WHERE id=?', $user->id);
+            $n = Db::one('SELECT failed_count FROM users WHERE id=?', $user->id)['failed_count'];
             if ($n >= 8) {
                 Db::run('UPDATE users SET failed_count=0, locked_until=? WHERE id=?', Clock::ms() + 15 * 60_000, $user->id);
             }

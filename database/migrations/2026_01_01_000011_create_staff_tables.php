@@ -14,7 +14,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        DB::unprepared(<<<'SQL'
+        \App\Support\Db::script(<<<'SQL'
             CREATE TABLE employees (
               id INTEGER PRIMARY KEY, company_id INTEGER NOT NULL REFERENCES companies(id), name TEXT NOT NULL, post TEXT, pan TEXT, phone TEXT, join_date TEXT, left_date TEXT,
               basic INTEGER NOT NULL, allowance INTEGER NOT NULL DEFAULT 0, ssf INTEGER NOT NULL DEFAULT 0, ssf_no TEXT, bank_name TEXT, bank_account TEXT,

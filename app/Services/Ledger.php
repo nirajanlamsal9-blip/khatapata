@@ -20,7 +20,11 @@ class Ledger
     public function nextNumber(int $co, string $kind, string $date): string
     {
         $fy = NepaliDate::fiscalYear($date);
-        $n = Db::one('INSERT INTO sequences VALUES (?,?,?,1) ON CONFLICT DO UPDATE SET last=last+1 RETURNING last', $co, $kind, $fy['startYear'])['last'];
+        $n = Db::tx(function () use ($co, $kind, $fy) { // the write lock is held between the two, so no number is given twice
+            Db::run('INSERT INTO sequences VALUES (?,?,?,1) ON CONFLICT (company_id, kind, fy) DO UPDATE SET last=last+1', $co, $kind, $fy['startYear']);
+
+            return Db::one('SELECT last FROM sequences WHERE company_id=? AND kind=? AND fy=?', $co, $kind, $fy['startYear'])['last'];
+        });
 
         return sprintf('%s-%s-%05d', self::PREFIX[$kind], $fy['label'], $n);
     }

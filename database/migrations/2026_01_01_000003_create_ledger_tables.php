@@ -14,7 +14,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        DB::unprepared(<<<'SQL'
+        \App\Support\Db::script(<<<'SQL'
             CREATE TABLE accounts (
               id INTEGER PRIMARY KEY, company_id INTEGER NOT NULL REFERENCES companies(id),
               code TEXT NOT NULL, name TEXT NOT NULL,

@@ -14,7 +14,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        DB::unprepared(<<<'SQL'
+        \App\Support\Db::script(<<<'SQL'
             CREATE TABLE payments (
               id INTEGER PRIMARY KEY, company_id INTEGER NOT NULL REFERENCES companies(id),
               type TEXT NOT NULL CHECK (type IN ('receipt','payment')), number TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'approved' CHECK (status IN ('approved','void')),

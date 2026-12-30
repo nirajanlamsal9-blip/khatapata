@@ -75,7 +75,8 @@ class Codes
     public function check(string $token, string $code): array
     {
         $c = $this->load($token);
-        if (Db::one('UPDATE challenges SET attempts=attempts+1 WHERE id=? RETURNING attempts', $c['id'])['attempts'] > self::TRIES) {
+        Db::run('UPDATE challenges SET attempts=attempts+1 WHERE id=?', $c['id']); // counted before it is read, so tries at the same moment cannot slip through
+        if (Db::one('SELECT attempts FROM challenges WHERE id=?', $c['id'])['attempts'] > self::TRIES) {
             throw new Bad('Too many wrong codes. Start again', 429);
         }
         if (! hash_equals($c['code_hash'], $this->hash($c['id'], $code))) {

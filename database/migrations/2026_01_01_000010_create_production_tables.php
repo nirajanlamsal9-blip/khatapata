@@ -14,7 +14,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        DB::unprepared(<<<'SQL'
+        \App\Support\Db::script(<<<'SQL'
             CREATE TABLE boms ( -- a recipe: what goes into making `qty` of one item
               id INTEGER PRIMARY KEY, company_id INTEGER NOT NULL REFERENCES companies(id), product_id INTEGER NOT NULL, qty INTEGER NOT NULL CHECK (qty > 0),
               notes TEXT, active INTEGER NOT NULL DEFAULT 1, labour INTEGER NOT NULL DEFAULT 0, UNIQUE (company_id, id), FOREIGN KEY (company_id, product_id) REFERENCES products(company_id, id)

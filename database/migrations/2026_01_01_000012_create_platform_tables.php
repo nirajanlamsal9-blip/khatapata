@@ -14,7 +14,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        DB::unprepared(<<<'SQL'
+        \App\Support\Db::script(<<<'SQL'
             CREATE TABLE subscription_payments ( -- what a business paid the person who runs the site; not part of its books
                   id INTEGER PRIMARY KEY, company_id INTEGER NOT NULL REFERENCES companies(id), plan TEXT NOT NULL, from_date TEXT NOT NULL, to_date TEXT NOT NULL, amount INTEGER NOT NULL CHECK (amount >= 0),
                   method TEXT NOT NULL, note TEXT, before_plan TEXT NOT NULL, before_until TEXT, cancelled INTEGER NOT NULL DEFAULT 0, created_by INTEGER NOT NULL, created_at INTEGER NOT NULL
